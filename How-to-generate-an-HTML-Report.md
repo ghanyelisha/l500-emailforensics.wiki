@@ -6,7 +6,7 @@ With the [Email Forensics](https://github.com/ghanyelisha/l500-emailforensics) y
 
 ### Parameter
 You must use **`-o`** parameter to specify the output file.
-<img  height="907" alt="image" src="https://github.com/user-attachments/assets/5b2f89a4-3df2-4608-804c-1d22089f1428" />
+<img width="1899"  alt="image" src="https://github.com/user-attachments/assets/832098c9-2c35-4325-bd40-6cf3b89addde" />
 
 
 ### Run
